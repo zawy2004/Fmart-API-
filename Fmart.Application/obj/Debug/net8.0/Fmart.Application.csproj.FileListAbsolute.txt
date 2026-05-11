@@ -1,0 +1,15 @@
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\Fmart.Application.csproj.AssemblyReference.cache
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\Fmart.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\Fmart.Application.AssemblyInfoInputs.cache
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\Fmart.Application.AssemblyInfo.cs
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\Fmart.Application.csproj.CoreCompileInputs.cache
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\bin\Debug\net8.0\Fmart.Application.deps.json
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\bin\Debug\net8.0\Fmart.Application.dll
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\bin\Debug\net8.0\Fmart.Application.pdb
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\bin\Debug\net8.0\Fmart.Domain.dll
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\bin\Debug\net8.0\Fmart.Domain.pdb
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\Fmart.Ap.3B897CAB.Up2Date
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\Fmart.Application.dll
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\refint\Fmart.Application.dll
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\Fmart.Application.pdb
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Application\obj\Debug\net8.0\ref\Fmart.Application.dll

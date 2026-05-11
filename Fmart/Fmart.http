@@ -1,0 +1,6 @@
+@Fmart_HostAddress = http://localhost:5076
+
+GET {{Fmart_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

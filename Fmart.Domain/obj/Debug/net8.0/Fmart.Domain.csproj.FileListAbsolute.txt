@@ -1,0 +1,11 @@
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\bin\Debug\net8.0\Fmart.Domain.deps.json
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\bin\Debug\net8.0\Fmart.Domain.dll
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\bin\Debug\net8.0\Fmart.Domain.pdb
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\obj\Debug\net8.0\Fmart.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\obj\Debug\net8.0\Fmart.Domain.AssemblyInfoInputs.cache
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\obj\Debug\net8.0\Fmart.Domain.AssemblyInfo.cs
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\obj\Debug\net8.0\Fmart.Domain.csproj.CoreCompileInputs.cache
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\obj\Debug\net8.0\Fmart.Domain.dll
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\obj\Debug\net8.0\refint\Fmart.Domain.dll
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\obj\Debug\net8.0\Fmart.Domain.pdb
+C:\Users\gia huy\Documents\duan\Fmart\Fmart.Domain\obj\Debug\net8.0\ref\Fmart.Domain.dll

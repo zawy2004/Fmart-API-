@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "CRMbUSEIxSo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gia huy\\Documents\\duan\\Fmart\\Fmart.Domain\\Fmart.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gia huy\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.17\\microsoft.netcore.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\gia huy\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.17\\microsoft.windowsdesktop.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\gia huy\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.17\\microsoft.aspnetcore.app.ref.8.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}
